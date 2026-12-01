@@ -45,7 +45,7 @@ export const ProjectCardRgb = ({ project }: PropsType) => {
           cursor={!project.isActive ? "default" : "pointer"}
         >
           <Box
-            className="card rgb"
+            className="card"
             w={{ base: "min(90vw, 26rem)", md: "22rem" }}
             mx="auto"
           >
@@ -61,7 +61,6 @@ export const ProjectCardRgb = ({ project }: PropsType) => {
               <Box roundedBottom={"md"} py=".5rem">
                 <Stack>
                   <Text
-                    fontFamily={"Roboto, sans-serif"}
                     fontWeight={"semibold"}
                     fontSize={"1.3rem"}
                   >
@@ -94,7 +93,6 @@ export const ProjectCardRgb = ({ project }: PropsType) => {
                                 )?.color
                               }
                               fontWeight={'semibold'}
-                              fontFamily={"Roboto, sans-serif"}
 
                             >
                               {technology}
@@ -108,7 +106,6 @@ export const ProjectCardRgb = ({ project }: PropsType) => {
                         !hover ? "slide-in-bottom" : "slide-out-bottom"
                       }
                       opacity={".8"}
-                      fontFamily={"Roboto, sans-serif"}
                     >
                       {project.description}
                     </Text>

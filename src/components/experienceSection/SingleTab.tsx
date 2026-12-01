@@ -28,16 +28,13 @@ export const SingleTab = ({
     >
       <VStack
         my="0.5em"
-        _hover={{
-          textShadow:
-            " 0 0 1px #acfeff, 0 1px 2px #acfeff",
-        }}
+        _hover={{ color: "white" }}
         spacing={1}
       >
         <Heading
           w={["75vw","75vw","15vw","15vw","15vw"]}
           fontSize={["1.5em", "1.5em", "1em", "1.2em", "1.5em"]}
-          textColor={selected === index ? "portfolio.500" : "white"}
+          textColor={selected === index ? "white" : "whiteAlpha.600"}
         >
           {singleTab.company}
         </Heading>

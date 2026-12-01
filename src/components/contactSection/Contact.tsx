@@ -128,20 +128,18 @@ export default function Contact() {
     <Box
       id="contacts"
       position={"relative"}
-      bgGradient="linear(to-l, pink.600, #1A191D, portfolio.800)"
+      bgColor={"#1A191D"}
+      borderTop={"1px solid"}
+      borderColor={"whiteAlpha.100"}
+      pt={{ base: "3rem", md: "5rem" }}
+      pb={{ base: "2rem", md: "4rem" }}
     >
-  <Stack spacing={10} my="1rem" px={{ base: "3vw", md: "4vw" }}>
+      <Stack spacing={10} px={{ base: "4vw", md: "6vw" }}>
         <Heading
           lineHeight={1.1}
           fontSize={["2.5rem", "2.5rem", "3rem", "4rem", "4rem", "4rem"]}
         >
-          <Text
-            as={"span"}
-            bgGradient="linear(to-r, portfolio.400,pink.400)"
-            bgClip="text"
-          >
-            Let's get in touch!
-          </Text>
+          Let's get in touch
         </Heading>
       </Stack>
       <Center>
@@ -157,7 +155,9 @@ export default function Contact() {
             </Hide>
           </Box>
           <Stack
-            bgColor={"#1A191D"}
+            bgColor={"#222126"}
+            border={"1px solid"}
+            borderColor={"whiteAlpha.100"}
             rounded={"xl"}
             p={{ base: 4, sm: 6, md: 8 }}
             w={{ base: "min(92vw, 32rem)", md: "42vw" }}
@@ -167,21 +167,12 @@ export default function Contact() {
           >
             <Stack spacing={4}>
               <Heading
-                bgGradient={"linear(to-l, portfolio.400,pink.400)"}
                 lineHeight={1.1}
                 fontSize={{ base: "2xl", sm: "3xl", md: "4xl" }}
-                bgClip="text"
               >
-                Contact Me
-                <Text
-                  as={"span"}
-                  bgGradient="linear(to-r, portfolio.400,pink.400)"
-                  bgClip="text"
-                >
-                  !
-                </Text>
+                Contact me
               </Heading>
-              <Text color={"gray.500"} fontSize={{ base: "sm", sm: "md" }} mb={'1rem'}>
+              <Text color={"whiteAlpha.800"} fontSize={{ base: "sm", sm: "md" }} lineHeight={1.6} mb={'1rem'}>
                 Leave your contacts here and I will answer ASAP
               </Text>
             </Stack>
@@ -198,10 +189,10 @@ export default function Contact() {
                     isInvalid={errors?.name ? true : false}
                     h="6rem"
                   >
-                    <FormLabel color={"gray.500"}>First name</FormLabel>
+                    <FormLabel color={"whiteAlpha.800"}>First name</FormLabel>
                     <InputGroup>
                       <InputLeftElement
-                        color="gray.300"
+                        color="gray.500"
                         fontSize="1.2em"
                         children={<FaUser />}
                       />
@@ -209,9 +200,9 @@ export default function Contact() {
                         placeholder="First Name"
                         bg={"gray.100"}
                         border={0}
-                        color={"gray.500"}
+                        color={"gray.800"}
                         _placeholder={{
-                          color: "gray.500",
+                          color: "gray.600",
                         }}
                         {...register("name", {
                           required: "This is required",
@@ -229,10 +220,10 @@ export default function Contact() {
                     isInvalid={errors?.mail ? true : false}
                     h="6rem"
                   >
-                    <FormLabel color={"gray.500"}>Email</FormLabel>
+                    <FormLabel color={"whiteAlpha.800"}>Email</FormLabel>
                     <InputGroup>
                       <InputLeftElement
-                        color="gray.300"
+                        color="gray.500"
                         fontSize="1.2em"
                         children={<EmailIcon />}
                       />
@@ -240,9 +231,9 @@ export default function Contact() {
                         placeholder="example@mail.io"
                         bg={"gray.100"}
                         border={0}
-                        color={"gray.500"}
+                        color={"gray.800"}
                         _placeholder={{
-                          color: "gray.500",
+                          color: "gray.600",
                         }}
                         {...register("mail", {
                           required: "This is required",
@@ -259,10 +250,10 @@ export default function Contact() {
                     isInvalid={errors?.phone ? true : false}
                     h="6rem"
                   >
-                    <FormLabel color={"gray.500"}>Phone</FormLabel>
+                    <FormLabel color={"whiteAlpha.800"}>Phone</FormLabel>
                     <InputGroup>
                       <InputLeftElement
-                        color="gray.300"
+                        color="gray.500"
                         fontSize="1.2em"
                         children={<PhoneIcon />}
                       />
@@ -271,9 +262,9 @@ export default function Contact() {
                         bg={"gray.100"}
                         type="tel"
                         border={0}
-                        color={"gray.500"}
+                        color={"gray.800"}
                         _placeholder={{
-                          color: "gray.500",
+                          color: "gray.600",
                         }}
                         {...register("phone")}
                         name="phone"
@@ -285,15 +276,15 @@ export default function Contact() {
                   </FormControl>
 
                   <FormControl>
-                    <FormLabel color={"gray.500"}>Message</FormLabel>
+                    <FormLabel color={"whiteAlpha.800"}>Message</FormLabel>
                     <InputGroup>
                       <Textarea
                         placeholder="Your message..."
                         bg={"gray.100"}
                         border={0}
-                        color={"gray.500"}
+                        color={"gray.800"}
                         _placeholder={{
-                          color: "gray.500",
+                          color: "gray.600",
                         }}
                         {...register("message")}
                         name="message"
@@ -305,17 +296,16 @@ export default function Contact() {
                   fontFamily={"heading"}
                   mt={8}
                   w={"full"}
-                  bgGradient="linear(to-r, portfolio.400,pink.400)"
-                  color={"white"}
+                  bg={"portfolio.400"}
+                  color={"black"}
                   _hover={{
-                    bgGradient: "linear(to-r, portfolio.400,pink.400)",
-                    boxShadow: "xl",
+                    bg: "portfolio.300",
                   }}
                   type="submit"
                   disabled={isSubmitting}
                 >
                   {isSubmitting ? (
-                    <Spinner size="md" color="white" />
+                    <Spinner size="md" color="black" />
                   ) : (
                     "Submit"
                   )}

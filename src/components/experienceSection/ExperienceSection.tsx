@@ -1,7 +1,7 @@
 import {
+  Box,
   Center,
   Flex,
-  HStack,
   Heading,
   TabList,
   TabPanels,
@@ -18,18 +18,14 @@ export const ExperienceSection = () => {
   const [selected, setselected] = useState<number>(0);
   return (
     <>
-      <HStack id="experience">
-        <Heading
-          fontSize={["2.5rem", "2.5rem", "3rem", "4rem", "4rem", "4rem"]}
-          mt="1rem"
-          px={{ base: "3vw", md: "4vw" }}
-        >
+      <Box id="experience" pt={{ base: "3rem", md: "5rem" }} px={{ base: "4vw", md: "6vw" }}>
+        <Heading fontSize={["2.5rem", "2.5rem", "3rem", "4rem", "4rem", "4rem"]}>
           Experience
-          <Text fontSize={["md","md","md","lg","lg","xl"]} mt='1rem' fontWeight={'semibold'} color={'yellow.400'}>
-            Click a tab to view the corresponding experience
-          </Text>
         </Heading>
-      </HStack>
+        <Text fontSize={["md", "md", "md", "lg"]} mt="0.75rem" lineHeight="1.6" color="whiteAlpha.700">
+          Select a company to see the role
+        </Text>
+      </Box>
       <Center my="2rem">
       <Tabs variant={"line"}>
         <Center >

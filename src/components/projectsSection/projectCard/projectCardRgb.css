@@ -6,10 +6,10 @@
     width: min(90vw, 26rem);
     margin: 1.5rem auto;
     grid-template-areas: "image" "text" "stats";
-    border-radius: 18px;
-    background: #1d1d1d;
-    box-shadow: 5px 5px 15px rgba(0,0,0,0.9);
-    font-family: roboto;
+    border-radius: 12px;
+    background: #222126;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: border-color 0.2s ease;
     text-align: justify;
     cursor: pointer;
     transform-style: preserve-3d;
@@ -22,43 +22,19 @@
       margin: 1.5rem;
     }
   }
-  .rgb::after {
-    content:"";
-    background: linear-gradient(45deg,
-    #ff0000 0%, 
-    #ff9a00 10%,
-    #d0de21 20%,
-    #4fdc4a 30%, 
-    #3fdad8 40%,
-    #2fc9e2 50%, 
-    #1c7fee 60%, 
-    #5f15f2 70%, 
-    #ba0cf8 80%, 
-    #fb07d9 90%, 
-    #ff0000 100%  )
-    repeat 0% 0% / 300% 100%;
-    position: absolute;
-    inset: -3px;
-    border-radius: 16px;
-    filter: blur(8px);
-    transform: translateZ(-1px); /*or z-index */
-    animation: rgb 6s linear infinite;
-  }
-  @keyframes rgb {
-    0% {background-position: 0% 50%;}
-    50% {background-position: 100% 50%;}
-    100% {background-position: 0% 50%;}
+  .card:hover {
+    border-color: rgba(255, 255, 255, 0.24);
   }
   .js-tilt-glare {
-    border-radius: 18px;
+    border-radius: 12px;
   }
   .card-image {
     grid-area: image;
     width: 100%;
     height: clamp(200px, 45vw, 240px);
     background: linear-gradient(#fff0 0%, #fff0 70%, #1d1d1d 100%);
-    border-top-left-radius: 15px;
-    border-top-right-radius: 15px;
+    border-top-left-radius: 11px;
+    border-top-right-radius: 11px;
     object-fit: cover;
   }
   @media (min-width: 48em) {
@@ -69,8 +45,8 @@
   
   .card-text {
     grid-area: text;
-    margin: 1.2rem;
-    margin-top: .5rem;
+    margin: 1.5rem;
+    margin-top: 1rem;
     text-align: left;
     transform: translateZ(30px);
   }

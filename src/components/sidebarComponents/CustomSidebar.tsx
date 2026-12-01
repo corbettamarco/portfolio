@@ -16,8 +16,6 @@ export const CustomSidebar = () => {
     <Hide above="md">
       <Sidebar
         position={"fixed"}
-        transition="width"
-        transitionDuration="normal"
         w={"15rem"}
         bgColor={"rgba(0,0,0,0.6)"}
         isOpen={isOpen}

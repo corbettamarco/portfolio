@@ -16,8 +16,8 @@ export const theme = extendTheme({
     },
   },
   fonts: {
-    heading: `'Open Sans', sans-serif`,
-    body: `'Raleway', sans-serif`,
+    heading: `'Space Grotesk', sans-serif`,
+    body: `'Space Grotesk', sans-serif`,
   },
   styles: {
     global: {

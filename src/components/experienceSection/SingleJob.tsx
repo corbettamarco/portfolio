@@ -40,7 +40,7 @@ export const SingleJob = ({ job }: { job: JobType }) => {
           />
           <Heading pt={"1rem"}>{job.company}</Heading>
           <Text
-            color={"portfolio.500"}
+            color={"whiteAlpha.800"}
             fontSize={["1.2rem", "1.2rem", "1.2rem", "1.5rem", "1.5rem"]}
             textAlign={"center"}
           >
@@ -73,7 +73,7 @@ export const SingleJob = ({ job }: { job: JobType }) => {
           mt={["1rem", "1rem", "2rem", "2rem", "2rem"]}
         >
           <VStack pl={["1rem", "1rem","1rem","0rem","0rem"]}>
-            <Text textAlign={['center','center','left','left','left']} fontWeight={"semibold"} maxW={["100%", "100%", "100%", "70%", "70%",]}>{job.desc}</Text>
+            <Text textAlign={['center','center','left','left','left']} lineHeight={"1.7"} color={"whiteAlpha.900"} maxW={["100%", "100%", "100%", "70%", "70%",]}>{job.desc}</Text>
             <Center>
               <Wrap w="100%" pt="2rem">
                 {job.icons?.map((icon, index) => {
