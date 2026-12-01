@@ -39,7 +39,7 @@ export const jobs: JobType[] = [
     role: "Email Campaign Developer",
     img: "tods.png",
     location: 'Milan',
-    desc: "Creation and editing of HTML email templates for global newlsetter campaigns for Tod's, Hogan, Fay and Roger Vivier brands. Usage of Adobe Campaign and Adobe Dreaweaver. Interational team collaboration.",
+    desc: "Creation and editing of HTML email templates for global newsletter campaigns for Tod's, Hogan, Fay and Roger Vivier brands. Usage of Adobe Campaign and Adobe Dreamweaver. International team collaboration.",
     icons: [
       <SiHtml5 color="#DD4B24" />,
       <SiCss3 color="#254BDD" />,
@@ -74,11 +74,11 @@ export const jobs: JobType[] = [
   },
   {
     company: "Software Inside",
-    dates: "01/2024 - 04/2025",
+    dates: "01/2025 - 04/2025",
     role: "Software Developer",
     img: "software-inside.jpg",
     location: 'Remote',
-    desc: "Development of both frontend and backend of webapps forcustomer companies. Usage of Golang, Java Springboot, Docker, Angular",
+    desc: "Development of both frontend and backend of webapps for customer companies. Usage of Golang, Java Springboot, Docker, Angular",
     icons: [
       <Image src="golang.png" h="80px" m="0" />,
       <Image src="Spring_Boot.png" h="80px" m="0" />,
